@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ondrelle.example/sitemap.xml

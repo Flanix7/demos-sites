@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bistrot Ondrelle — Cuisine de marché à Machecoul</title>
+<meta name="description" content="Bistrot Ondrelle, cuisine de marché et vins de Loire à Machecoul. Ardoise du midi, carte du soir, réservation en ligne.">
+<link rel="canonical" href="https://ondrelle.example/">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Bistrot Ondrelle — Cuisine de marché à Machecoul">
+<meta property="og:description" content="Ardoise du midi, carte du soir, vins de Loire. Réservez votre table en ligne.">
+<meta property="og:image" content="img/plat-1600.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f3a2e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('ondrelle-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Bistrot Ondrelle","description":"Bistrot de cuisine de marché (entreprise fictive — site de démonstration)","servesCuisine":["Française","Cuisine de marché"],"priceRange":"€€","telephone":"+33261910412","email":"bonjour@ondrelle.example","url":"https://ondrelle.example/","image":"https://ondrelle.example/img/plat-1600.webp","acceptsReservations":"True","menu":"https://ondrelle.example/#carte","address":{"@type":"PostalAddress","streetAddress":"3 quai du Falleron","postalCode":"44270","addressLocality":"Machecoul-Saint-Même","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":46.9935,"longitude":-1.8227},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"12:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday","Saturday"],"opens":"19:15","closes":"22:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top" aria-label="Bistrot Ondrelle, accueil">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 26c3-11 21-11 24 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="12" r="3.2" fill="var(--tomate)"/></svg>
+      <span>Ondrelle<small>bistrot · Machecoul</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#ardoise">L'ardoise</a><a href="#carte">La carte</a><a href="#lieu">Le lieu</a><a href="#infos">Infos</a>
+      <a class="btn btn--small" href="#reserver">Réserver</a>
+    </nav>
+    <div class="top__tools">
+      <span class="status" id="status" aria-live="polite"></span>
+      <button class="icon-btn" id="theme" type="button" aria-label="Basculer le thème clair / sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="kicker">Cuisine de marché · Vins de Loire · Machecoul</p>
+      <h1>On cuisine ce que le marché <em>raconte</em> le matin.</h1>
+      <p class="lead">Une petite salle de vingt-huit couverts au bord du Falleron. Le midi, une ardoise qui change chaque jour. Le soir, une carte courte, des poissons de la côte et des vins de vignerons du coin.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#reserver">Réserver une table</a>
+        <a class="btn btn--ghost" href="#ardoise">Voir l'ardoise du jour</a>
+      </div>
+    </div>
+    <figure class="hero__photo">
+      <img src="img/plat-1600.webp" srcset="img/plat-800.webp 800w, img/plat-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1068" alt="Assiette de pâtes fraîches aux herbes sur une table en bois" fetchpriority="high">
+      <figcaption class="ticket" id="heroTicket" aria-live="polite"><span>Aujourd'hui</span><strong>Chargement de l'ardoise…</strong></figcaption>
+    </figure>
+  </div>
+  <div class="marquee" aria-hidden="true"><div>Mogettes · Beurre blanc · Moules de Bouin · Gâteau nantais · Muscadet sur lie · Huîtres de la baie · Sarrasin · Fleur de sel · Mogettes · Beurre blanc · Moules de Bouin · Gâteau nantais · Muscadet sur lie · Huîtres de la baie · Sarrasin · Fleur de sel ·</div></div>
+</section>
+
+<section class="section ardoise-sec" id="ardoise" aria-labelledby="t-ardoise">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Le midi, du mardi au samedi</p>
+      <h2 id="t-ardoise">L'ardoise de la semaine</h2>
+      <p>Les plats changent tous les jours selon les arrivages. <span class="muted">Cette ardoise est chargée depuis un simple fichier : le restaurateur la met à jour en deux minutes.</span></p>
+    </div>
+    <div class="ardoise">
+      <div class="ardoise__days" role="tablist" aria-label="Jour de la semaine" id="days"></div>
+      <div class="ardoise__board" id="board" role="tabpanel" tabindex="0" aria-live="polite"></div>
+      <aside class="ardoise__prices" id="formules" aria-label="Formules du midi"></aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="carte" aria-labelledby="t-carte">
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div>
+        <p class="kicker">Jeudi, vendredi et samedi soir</p>
+        <h2 id="t-carte">La carte du soir</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer la carte">
+        <button class="chip is-on" data-filter="tout" aria-pressed="true">Tout</button>
+        <button class="chip" data-filter="vg" aria-pressed="false">Végétarien</button>
+        <button class="chip" data-filter="sg" aria-pressed="false">Sans gluten</button>
+        <button class="chip" data-filter="mer" aria-pressed="false">De la mer</button>
+      </div>
+    </div>
+    <div class="carte" id="carteList">
+      <div class="carte__col">
+        <h3>Pour commencer</h3>
+        <ul>
+          <li data-tags="mer sg"><span class="dish">Huîtres creuses de la baie, vinaigrette échalote <i>×6</i></span><span class="dots"></span><span class="price">14</span></li>
+          <li data-tags="vg sg"><span class="dish">Betteraves rôties, chèvre frais, noisettes</span><span class="dots"></span><span class="price">11</span></li>
+          <li data-tags=""><span class="dish">Terrine de campagne maison, pickles</span><span class="dots"></span><span class="price">10</span></li>
+          <li data-tags="mer"><span class="dish">Croquettes de cabillaud, mayonnaise au citron</span><span class="dots"></span><span class="price">12</span></li>
+        </ul>
+      </div>
+      <div class="carte__col">
+        <h3>Au cœur du repas</h3>
+        <ul>
+          <li data-tags="mer sg"><span class="dish">Poisson de la criée, beurre blanc, légumes du moment</span><span class="dots"></span><span class="price">24</span></li>
+          <li data-tags="sg"><span class="dish">Pièce de bœuf maturée, frites fraîches, jus corsé</span><span class="dots"></span><span class="price">26</span></li>
+          <li data-tags="vg"><span class="dish">Pâtes fraîches, champignons des bois, parmesan</span><span class="dots"></span><span class="price">19</span></li>
+          <li data-tags=""><span class="dish">Canette rôtie au miel du marais, carottes fanes</span><span class="dots"></span><span class="price">23</span></li>
+        </ul>
+      </div>
+      <div class="carte__col">
+        <h3>Pour finir</h3>
+        <ul>
+          <li data-tags="vg"><span class="dish">Gâteau nantais, crème au rhum</span><span class="dots"></span><span class="price">8</span></li>
+          <li data-tags="vg sg"><span class="dish">Mousse au chocolat noir, fleur de sel</span><span class="dots"></span><span class="price">8</span></li>
+          <li data-tags="vg sg"><span class="dish">Fromages affinés de la crèmerie voisine</span><span class="dots"></span><span class="price">9</span></li>
+        </ul>
+      </div>
+      <p class="carte__empty" id="carteEmpty" hidden>Aucun plat ne correspond à ce filtre ce soir. Demandez-nous : on adapte souvent.</p>
+    </div>
+    <p class="note">Prix en euros, service compris. Liste des allergènes disponible sur demande. Plats faits maison à partir de produits bruts.</p>
+  </div>
+</section>
+
+<section class="section resa-sec" id="reserver" aria-labelledby="t-resa">
+  <div class="wrap resa">
+    <div class="resa__intro">
+      <p class="kicker">Réservation</p>
+      <h2 id="t-resa">Votre table en trente secondes</h2>
+      <p>Choisissez le jour, le service et l'heure. Les créneaux grisés sont déjà complets. Au-delà de 8 personnes, appelez-nous : on vous prépare la grande table.</p>
+      <figure class="resa__photo"><img src="img/salle-800.webp" width="800" height="533" loading="lazy" alt="Verres à vin alignés sur une table dressée"></figure>
+    </div>
+    <form class="resa__card" id="resaForm" novalidate>
+      <fieldset class="step">
+        <legend><span>1</span> Le jour</legend>
+        <div class="cal" id="cal">
+          <div class="cal__head"><button type="button" class="icon-btn" id="calPrev" aria-label="Mois précédent">‹</button><strong id="calTitle"></strong><button type="button" class="icon-btn" id="calNext" aria-label="Mois suivant">›</button></div>
+          <div class="cal__dow" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+          <div class="cal__grid" id="calGrid" role="grid" aria-label="Choisir une date"></div>
+        </div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><span>2</span> Le service et l'heure</legend>
+        <div class="seg" role="radiogroup" aria-label="Service" id="services"></div>
+        <div class="slots" id="slots" role="radiogroup" aria-label="Heure"><p class="muted">Choisissez d'abord une date.</p></div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><span>3</span> Vous</legend>
+        <div class="guests"><span id="gLabel">Couverts</span>
+          <div class="stepper" role="group" aria-labelledby="gLabel"><button type="button" id="gMinus" aria-label="Retirer un couvert">−</button><output id="gCount" aria-live="polite">2</output><button type="button" id="gPlus" aria-label="Ajouter un couvert">+</button></div>
+        </div>
+        <div class="field"><label for="rName">Nom</label><input id="rName" name="name" autocomplete="name" required><small class="err"></small></div>
+        <div class="field2">
+          <div class="field"><label for="rTel">Téléphone</label><input id="rTel" name="tel" type="tel" autocomplete="tel" required pattern="^(\+33|0)[1-9]([ .\-]?\d{2}){4}$"><small class="err"></small></div>
+          <div class="field"><label for="rMail">E-mail <span class="muted">(facultatif)</span></label><input id="rMail" name="email" type="email" autocomplete="email"><small class="err"></small></div>
+        </div>
+        <div class="field"><label for="rNote">Une précision ? <span class="muted">(allergie, anniversaire, poussette…)</span></label><textarea id="rNote" rows="2"></textarea></div>
+      </fieldset>
+      <div class="resa__foot">
+        <p class="recap" id="recap" aria-live="polite">Aucune date choisie.</p>
+        <button class="btn" type="submit">Demander la réservation</button>
+      </div>
+      <div class="confirm" id="confirm" hidden tabindex="-1">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path class="tick" d="M14 25l7 7 13-15" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>C'est noté (démonstration)</h3>
+        <p id="confirmText"></p>
+        <p class="muted">Sur le vrai site, le restaurant reçoit la demande et vous confirme par SMS. Ici, rien n'est envoyé.</p>
+        <div class="confirm__btns"><button type="button" class="btn btn--ghost" id="ics">Ajouter à mon agenda</button><button type="button" class="btn" id="again">Nouvelle réservation</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="lieu" aria-labelledby="t-lieu">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Le lieu</p><h2 id="t-lieu">Une salle, un comptoir, une cuisine ouverte</h2></div>
+    <div class="mosaic">
+      <figure class="m1 reveal"><img src="img/ambiance-800.webp" srcset="img/ambiance-800.webp 800w, img/ambiance-1600.webp 1600w" sizes="(min-width: 900px) 40vw, 100vw" width="800" height="533" loading="lazy" alt="Salle chaleureuse éclairée par des ampoules suspendues"></figure>
+      <figure class="m2 reveal"><img src="img/equipe-800.webp" width="800" height="505" loading="lazy" alt="Deux personnes derrière le comptoir préparent des boissons"></figure>
+      <figure class="m3 reveal"><img src="img/vins-800.webp" width="800" height="531" loading="lazy" alt="Verres de vin blanc sur un comptoir sombre"></figure>
+      <div class="m4 reveal story">
+        <p>« Ondrelle », c'est le nom qu'on donnait au petit ruisseau derrière la maison de famille. On voulait un endroit simple, où l'on mange bien sans cérémonie, où le vin vient de gens qu'on connaît, et où la carte s'écrit avec les producteurs du marché du samedi.</p>
+        <ul class="facts"><li><strong>28</strong> couverts</li><li><strong>12</strong> producteurs à moins de 30 km</li><li><strong>1</strong> terrasse au bord de l'eau</li></ul>
+        <p class="muted small">Histoire, chiffres et équipe : textes d'exemple à remplacer par ceux du client.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section avis" aria-labelledby="t-avis">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Ils en parlent</p><h2 id="t-avis">Exemples d'avis</h2><p class="muted">Avis d'exemple rédigés pour la démonstration, à remplacer par de vrais avis clients (Google, TripAdvisor…).</p></div>
+    <div class="quotes">
+      <blockquote><span class="tag">Exemple d'avis</span><p>« Le beurre blanc est exactement comme chez ma grand-mère. Service adorable, on reviendra pour la terrasse. »</p><footer>— Client d'exemple</footer></blockquote>
+      <blockquote><span class="tag">Exemple d'avis</span><p>« Formule du midi copieuse et vraiment pas chère pour la qualité. Le pain vient de la boulangerie d'à côté. »</p><footer>— Cliente d'exemple</footer></blockquote>
+      <blockquote><span class="tag">Exemple d'avis</span><p>« Belle sélection de vins nature, et le patron prend le temps de conseiller. »</p><footer>— Client d'exemple</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section infos" id="infos" aria-labelledby="t-infos">
+  <div class="wrap infos__grid">
+    <div>
+      <p class="kicker">Infos pratiques</p>
+      <h2 id="t-infos">Nous trouver</h2>
+      <address>3 quai du Falleron<br>44270 Machecoul-Saint-Même<br><a href="tel:+33261910412">02 61 91 04 12</a><br><a href="mailto:bonjour@ondrelle.example">bonjour@ondrelle.example</a></address>
+      <table class="hours" id="hours">
+        <caption class="sr">Horaires d'ouverture</caption>
+        <tbody>
+          <tr data-d="1"><th scope="row">Lundi</th><td>Fermé</td></tr>
+          <tr data-d="2"><th scope="row">Mardi</th><td>12h – 14h</td></tr>
+          <tr data-d="3"><th scope="row">Mercredi</th><td>12h – 14h</td></tr>
+          <tr data-d="4"><th scope="row">Jeudi</th><td>12h – 14h · 19h15 – 22h</td></tr>
+          <tr data-d="5"><th scope="row">Vendredi</th><td>12h – 14h · 19h15 – 22h</td></tr>
+          <tr data-d="6"><th scope="row">Samedi</th><td>12h – 14h · 19h15 – 22h</td></tr>
+          <tr data-d="0"><th scope="row">Dimanche</th><td>Fermé</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="map" role="img" aria-label="Plan schématique : le bistrot est sur le quai, à deux pas de la place du marché">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="300" fill="var(--map-bg)"/>
+        <path d="M-10 210 C 80 190, 140 240, 230 215 S 360 180, 420 200 L420 245 C 340 228, 300 262, 220 258 S 70 240, -10 250Z" fill="var(--map-water)"/>
+        <g stroke="var(--map-road)" stroke-width="10" fill="none" stroke-linecap="round"><path d="M40 0 L120 300"/><path d="M0 120 L400 90"/><path d="M260 0 C 250 80, 300 140, 290 300"/></g>
+        <g stroke="var(--map-road2)" stroke-width="4" fill="none"><path d="M120 300 L200 160 L330 150"/><path d="M60 40 L240 30"/></g>
+        <rect x="150" y="105" width="70" height="40" rx="4" fill="var(--map-block)"/><text x="185" y="130" text-anchor="middle" font-size="11" fill="var(--map-text)">Marché</text>
+        <text x="40" y="236" font-size="12" font-style="italic" fill="var(--map-text)">le Falleron</text>
+        <g class="pin" transform="translate(236 196)"><circle r="20" fill="var(--tomate)" opacity=".18"/><path d="M0 0 C -12 -14,-12 -30,0 -30 S 12 -14,0 0Z" fill="var(--tomate)"/><circle cy="-20" r="4" fill="#fff"/></g>
+      </svg>
+      <div class="map__legend"><strong>Bistrot Ondrelle</strong><span>Parking gratuit place du marché · 2 min à pied</span><a href="https://www.openstreetmap.org/#map=16/46.9935/-1.8227" rel="noopener" target="_blank">Ouvrir l'itinéraire ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="t-contact">
+  <div class="wrap contact__grid">
+    <div><p class="kicker">Privatisation, groupe, question</p><h2 id="t-contact">Écrivez-nous</h2><p>Repas de famille, pot d'entreprise, soirée vigneron : la salle se privatise le dimanche et le lundi.</p></div>
+    <form id="contactForm" class="contact__form" novalidate>
+      <div class="field2">
+        <div class="field"><label for="cName">Nom</label><input id="cName" autocomplete="name" required><small class="err"></small></div>
+        <div class="field"><label for="cMail">E-mail</label><input id="cMail" type="email" autocomplete="email" required><small class="err"></small></div>
+      </div>
+      <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" rows="4" required minlength="10"></textarea><small class="err"></small></div>
+      <label class="check"><input type="checkbox" id="cOk" required> <span>J'accepte que mes données servent uniquement à répondre à ma demande (<a href="confidentialite.html">confidentialité</a>).</span></label>
+      <small class="err" id="cOkErr"></small>
+      <button class="btn" type="submit">Envoyer</button>
+      <p class="form-msg" id="contactMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="logo logo--foot"><span>Ondrelle<small>bistrot · Machecoul</small></span></div>
+    <nav aria-label="Liens légaux"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité &amp; cookies</a><a href="#top">Haut de page ↑</a></nav>
+    <p class="demo">Site de démonstration — entreprise, adresse, prix et avis fictifs. Photos libres de droits (voir CREDITS).</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

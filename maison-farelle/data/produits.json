@@ -1,0 +1,18 @@
+{
+  "_aide": "Catalogue click & collect. Prix TTC en euros. 'ico' = pictogramme (baguette, miche, croissant, tarte, gateau). 'veille' = à commander la veille.",
+  "categories": ["Pains", "Viennoiseries", "Pâtisseries", "Sur commande"],
+  "produits": [
+    {"id":"trad","cat":"Pains","nom":"Baguette tradition","desc":"Farine Label Rouge, pétrie lentement, croûte qui chante.","prix":1.35,"ico":"baguette"},
+    {"id":"camp","cat":"Pains","nom":"Pain de campagne au levain","desc":"Levain naturel, 24 h de fermentation. 800 g.","prix":4.6,"ico":"miche"},
+    {"id":"seigle","cat":"Pains","nom":"Seigle & sarrasin","desc":"Mie dense, parfait avec les huîtres. 500 g.","prix":4.2,"ico":"miche"},
+    {"id":"graines","cat":"Pains","nom":"Pain aux graines","desc":"Lin, tournesol, courge, sésame. 450 g.","prix":3.9,"ico":"miche"},
+    {"id":"crois","cat":"Viennoiseries","nom":"Croissant pur beurre","desc":"Beurre AOP Charentes-Poitou, feuilletage maison.","prix":1.3,"ico":"croissant"},
+    {"id":"choco","cat":"Viennoiseries","nom":"Pain au chocolat","desc":"Deux barres de chocolat noir 64 %.","prix":1.45,"ico":"croissant"},
+    {"id":"brioche","cat":"Viennoiseries","nom":"Brioche vendéenne","desc":"Tressée à la main, parfumée à la fleur d'oranger. 500 g.","prix":7.5,"ico":"miche"},
+    {"id":"nantais","cat":"Pâtisseries","nom":"Gâteau nantais","desc":"Amande, rhum, glaçage fin. 4 parts.","prix":14,"ico":"gateau"},
+    {"id":"flan","cat":"Pâtisseries","nom":"Flan pâtissier vanille","desc":"Vanille de Madagascar, pâte brisée maison. La part.","prix":3.2,"ico":"tarte"},
+    {"id":"tartepom","cat":"Pâtisseries","nom":"Tarte aux pommes du verger","desc":"Pommes de Saint-Mars, compotée maison. 6 parts.","prix":18,"ico":"tarte"},
+    {"id":"galette","cat":"Sur commande","nom":"Galette frangipane","desc":"Pour janvier. 6 parts, fève et couronne.","prix":22,"ico":"tarte","veille":true},
+    {"id":"piece","cat":"Sur commande","nom":"Pièce montée choux","desc":"Prix par chou (minimum 30). À commander 5 jours avant.","prix":1.6,"ico":"gateau","veille":true}
+  ]
+}

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La Guinguette de la Bonde — Bar-épicerie associatif au bord du marais</title>
+<meta name="description" content="La Guinguette de la Bonde, bar-épicerie associatif du village : dépôt de pain, produits du coin, petit marché du vendredi, bals et soirées, salle à privatiser. Au bord du marais, en Pays de Retz.">
+<link rel="canonical" href="https://guinguette-bonde.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Guinguette de la Bonde">
+<meta property="og:description" content="Bar-épicerie associatif : pain, produits du coin, marché du vendredi, bals et soirées au bord du marais.">
+<meta property="og:image" content="img/guirlandes-1600.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f6f6a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/caveat-brush-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('gb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"La Guinguette de la Bonde","description":"Bar-épicerie associatif de village (association fictive — site de démonstration)","telephone":"+33261911254","email":"coucou@guinguette-bonde.example","url":"https://guinguette-bonde.example/","image":"https://guinguette-bonde.example/img/guirlandes-1600.webp","priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"Lieu-dit la Bonde","postalCode":"44580","addressLocality":"Villeneuve-en-Retz","addressCountry":"FR"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top" aria-label="La Guinguette de la Bonde, accueil">
+      <svg viewBox="0 0 48 32" aria-hidden="true"><path d="M2 6q22 12 44 0" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 8.5l4 10 4-8zM19 11.5l4 10 4-10zM31 10.5l4 9 4-10.5z" fill="var(--sun)"/><path d="M19 11.5l4 10 4-10z" fill="var(--tomato)"/></svg>
+      <span><small>La Guinguette</small>de la Bonde</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#agenda">Agenda</a><a href="#epicerie">Épicerie &amp; pain</a><a href="#asso">L’asso</a><a href="#privatiser">Privatiser</a><a href="#infos">Horaires</a>
+    </nav>
+    <div class="top__tools">
+      <button class="icon-btn" id="theme" type="button" aria-label="Basculer thème clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <svg class="bunting" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q600 50 1200 4" stroke="currentColor" stroke-width="2" fill="none"/><g id="flags"></g></svg>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="hand">Bar · épicerie · dépôt de pain</p>
+      <h1>Le bistrot du village, tenu par ses habitants, au bord du marais.</h1>
+      <p class="lead">Une association de voisins a rouvert le dernier café du bourg. On y prend son pain le matin, un verre le soir, et on danse dehors l’été.</p>
+      <div class="today" id="today" aria-live="polite"></div>
+      <div class="hero__cta"><a class="btn btn--tomato" href="#pain">Réserver mon pain</a><a class="btn btn--line" href="#agenda">Ce qui se passe</a></div>
+    </div>
+    <figure class="hero__img">
+      <img src="img/guirlandes-1600.webp" srcset="img/guirlandes-800.webp 800w, img/guirlandes-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 48vw" alt="Guirlandes d’ampoules colorées tendues entre des façades, un soir d’été" fetchpriority="high" width="1600" height="1014">
+      <figcaption class="hand">Les guirlandes ressortent en mai !</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="agenda">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Ce qui se passe à la Bonde</h2>
+      <p>Tout est ouvert à tous, adhérents ou pas. <span class="tag">agenda d’exemple</span></p>
+    </div>
+    <div class="chips" id="evChips" role="group" aria-label="Filtrer les événements">
+      <button type="button" class="chip is-on" data-k="tout" aria-pressed="true">Tout</button>
+      <button type="button" class="chip" data-k="fete" aria-pressed="false">Soirées &amp; bals</button>
+      <button type="button" class="chip" data-k="marche" aria-pressed="false">Petit marché</button>
+      <button type="button" class="chip" data-k="village" aria-pressed="false">Vie du village</button>
+    </div>
+    <ul class="events" id="events"></ul>
+  </div>
+</section>
+
+<section class="section section--marsh" id="epicerie">
+  <div class="wrap epi">
+    <div>
+      <h2>L’épicerie du coin</h2>
+      <p>De quoi dépanner sans prendre la voiture, et surtout ce que font les gens d’ici : on connaît chaque producteur par son prénom.</p>
+      <ul class="rayons">
+        <li><b>Du marais</b>sel et fleur de sel, mogettes, anguilles fumées en saison</li>
+        <li><b>De la ferme</b>œufs, lait cru, fromages de chèvre, volailles sur commande</li>
+        <li><b>Du jardin</b>légumes du maraîcher selon la saison, plants au printemps</li>
+        <li><b>Du placard</b>pâtes, conserves, café, piles, papier toilette, croquettes</li>
+      </ul>
+      <p class="marche"><span class="hand">Le vendredi de 17 h à 19 h,</span> petit marché devant la guinguette : un maraîcher, une fromagère, un apiculteur, et la buvette ouverte.</p>
+    </div>
+    <div class="epi__imgs">
+      <img src="img/pains-800.webp" alt="Pains de campagne et miches posés sur un comptoir de boulangerie" loading="lazy" width="800" height="600">
+      <img src="img/etier-800.webp" alt="Canal du marais bordé d’herbes, une barque amarrée, ciel bleu" loading="lazy" width="800" height="533">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Le dépôt de pain</h2>
+      <p>Le boulanger du bourg voisin livre chaque matin à 7 h 45. Réservez avant 19 h, votre pain est mis de côté avec votre nom. <span class="tag">prix d’exemple</span></p>
+    </div>
+    <form class="pain" id="painForm" novalidate>
+      <div class="pain__list" id="breadList"></div>
+      <div class="pain__side">
+        <div class="field"><span class="field__lbl">Pour</span><p class="pain__day" id="painDay"></p></div>
+        <label class="field"><span class="field__lbl">Je passe</span><select id="painSlot"><option>entre 8 h et 9 h</option><option>entre 9 h et 10 h 30</option><option>entre 10 h 30 et 12 h 30</option></select></label>
+        <label class="field"><span class="field__lbl">À quel nom ?</span><input id="painName" autocomplete="name" required></label>
+        <p class="pain__total">Total : <b id="painTotal">0 €</b> <small>réglé au retrait</small></p>
+        <button class="btn btn--tomato btn--full" type="submit">Mettre mon pain de côté</button>
+        <p class="small">Démo : la commande reste dans votre navigateur.</p>
+      </div>
+      <div class="pain__done" id="painDone" hidden tabindex="-1"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section section--kraft" id="asso">
+  <div class="wrap asso">
+    <div>
+      <h2>Un bar tenu par une association</h2>
+      <p>La Guinguette est une association loi 1901. Une salariée à mi-temps tient l’épicerie le matin, les bénévoles se relaient au bar le soir. Les bénéfices servent à payer le loyer, les artistes et la prochaine fête.</p>
+      <p>Pas besoin d’être adhérent pour venir boire un verre. L’adhésion est à prix libre et donne une voix à l’assemblée générale.</p>
+      <div class="board" aria-label="Le tableau en liège du village">
+        <p class="hand board__title">Le tableau du village <span class="tag">annonces d’exemple</span></p>
+        <ul class="notes">
+          <li style="--r:-2deg">Prête une remorque le week-end, demander au bar.</li>
+          <li style="--r:1.5deg">Cherche covoiturage pour aller au marché de Machecoul.</li>
+          <li style="--r:-1deg">Donne plants de tomates, venez avec vos pots.</li>
+          <li style="--r:2deg">Atelier vélo : on répare ensemble, premier samedi du mois.</li>
+        </ul>
+      </div>
+    </div>
+    <form class="adh" id="adhForm" novalidate>
+      <h3>Rejoindre l’asso</h3>
+      <div class="field"><span class="field__lbl" id="cotLbl">Cotisation à prix libre</span>
+        <div class="pills" role="radiogroup" aria-labelledby="cotLbl">
+          <label><input type="radio" name="cot" value="2"><span>2 €</span></label>
+          <label><input type="radio" name="cot" value="5" checked><span>5 €</span></label>
+          <label><input type="radio" name="cot" value="10"><span>10 €</span></label>
+          <label><input type="radio" name="cot" value="20"><span>20 €</span></label>
+        </div>
+        <small class="small">Montants d’exemple, à fixer en assemblée générale.</small>
+      </div>
+      <div class="field"><span class="field__lbl" id="benLbl">Je veux bien donner un coup de main pour…</span>
+        <div class="checks" role="group" aria-labelledby="benLbl">
+          <label><input type="checkbox" name="ben" value="tenir le bar"> tenir le bar un soir par mois</label>
+          <label><input type="checkbox" name="ben" value="les fêtes"> monter et démonter les fêtes</label>
+          <label><input type="checkbox" name="ben" value="l’épicerie"> remplacer à l’épicerie</label>
+          <label><input type="checkbox" name="ben" value="la com"> les affiches et la page du village</label>
+        </div>
+      </div>
+      <label class="field"><span class="field__lbl">Prénom et nom</span><input id="aName" autocomplete="name" required></label>
+      <label class="field"><span class="field__lbl">E-mail ou téléphone</span><input id="aContact" required placeholder="pour la lettre des événements"></label>
+      <button class="btn btn--marsh btn--full" type="submit">J’adhère</button>
+      <div class="adh__done" id="adhDone" hidden tabindex="-1"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="privatiser">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Privatiser la salle et le jardin</h2>
+      <p>Pour un anniversaire, un baptême, un repas de classe ou une réunion d’asso. La salle accueille 50 personnes assises, le jardin donne sur l’étier. <span class="tag">disponibilités d’exemple</span></p>
+    </div>
+    <div class="priv">
+      <div class="cal">
+        <div class="cal__head"><button type="button" class="icon-btn" id="calPrev" aria-label="Mois précédent">‹</button><strong id="calTitle" aria-live="polite"></strong><button type="button" class="icon-btn" id="calNext" aria-label="Mois suivant">›</button></div>
+        <div class="cal__dow" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+        <div class="cal__grid" id="calGrid"></div>
+        <p class="cal__legend"><span class="lg lg--free"></span> libre <span class="lg lg--busy"></span> déjà réservé <span class="lg lg--bar"></span> soir d’ouverture du bar (journée possible)</p>
+      </div>
+      <form class="priv__form" id="privForm" novalidate>
+        <p class="priv__date" id="privDate">Choisissez une date dans le calendrier.</p>
+        <label class="field"><span class="field__lbl">Occasion</span><select id="pType"><option>Anniversaire</option><option>Repas de famille</option><option>Baptême</option><option>Réunion d’association</option><option>Autre</option></select></label>
+        <label class="field"><span class="field__lbl">Nombre d’invités : <output id="pNbOut">30</output></span><input type="range" id="pNb" min="10" max="80" value="30"></label>
+        <label class="check-one"><input type="checkbox" id="pMember"> Je suis adhérent·e</label>
+        <p class="priv__price" id="privPrice"></p>
+        <label class="field"><span class="field__lbl">Nom</span><input id="pName" autocomplete="name" required></label>
+        <label class="field"><span class="field__lbl">Téléphone</span><input id="pTel" type="tel" autocomplete="tel" required pattern="^(\+33|0)[1-9]([ .\-]?\d{2}){4}$" placeholder="06 12 34 56 78"></label>
+        <button class="btn btn--tomato btn--full" type="submit">Demander cette date</button>
+        <div class="priv__done" id="privDone" hidden tabindex="-1"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section--marsh" id="infos">
+  <div class="wrap infos">
+    <div>
+      <h2>Horaires</h2>
+      <div class="season" role="group" aria-label="Choisir la saison">
+        <button type="button" data-s="ete" aria-pressed="false">Mai → septembre</button>
+        <button type="button" data-s="hiver" aria-pressed="false">Octobre → avril</button>
+      </div>
+      <table class="hours" id="hoursTable"><caption class="sr">Horaires d’ouverture</caption><thead><tr><th scope="col">Jour</th><th scope="col">Épicerie &amp; pain</th><th scope="col">Bar</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="where">
+      <svg class="map" viewBox="0 0 360 240" role="img" aria-label="Plan schématique : la guinguette est au bout du bourg, au bord de l’étier, près du pont">
+        <rect width="360" height="240" fill="#e9e1cc"/>
+        <g stroke="#7fb3ad" fill="none"><path d="M0 170 C90 150 140 200 220 175 S320 150 360 165" stroke-width="12"/><path d="M60 240 C80 210 120 190 140 186" stroke-width="5"/><path d="M250 0 C240 60 260 120 230 172" stroke-width="5"/></g>
+        <g stroke="#b9c9a3" stroke-width="2"><path d="M20 205h40M30 220h50M280 205h50M290 222h40M300 120h40M290 100h40"/></g>
+        <path d="M0 90 H360" stroke="#fff" stroke-width="8"/><path d="M160 0 V240" stroke="#fff" stroke-width="6"/>
+        <rect x="153" y="160" width="14" height="26" fill="#9c8f78"/>
+        <g fill="#cdbf9f"><rect x="60" y="40" width="26" height="20"/><rect x="95" y="50" width="22" height="18"/><rect x="190" y="30" width="30" height="22"/><rect x="60" y="100" width="22" height="18"/></g>
+        <text x="90" y="30" font-size="12" fill="#5a5144">le bourg</text>
+        <circle cx="190" cy="140" r="12" fill="#e2533b" stroke="#2a2a28" stroke-width="2"/><text x="207" y="137" font-size="13" font-weight="800" fill="#2a2a28">la Guinguette</text><text x="207" y="152" font-size="11" fill="#2a2a28">jardin sur l’étier</text>
+        <text x="20" y="160" font-size="11" fill="#2f6f6a">l’étier</text><text x="262" y="82" font-size="11" fill="#5a5144">vers Machecoul →</text>
+        <text x="8" y="234" font-size="10" fill="#5a5144">Plan schématique</text>
+      </svg>
+      <p><strong>La Guinguette de la Bonde</strong><br>Lieu-dit la Bonde, 44580 Villeneuve-en-Retz</p>
+      <p class="btns"><a class="btn btn--sun" href="tel:+33261911254">02 61 91 12 54</a><a class="btn btn--line btn--light" href="mailto:coucou@guinguette-bonde.example">Écrire à l’asso</a></p>
+      <p class="small small--light">Parking dans le pré à côté. Piste cyclable depuis le bourg. Salle de plain-pied.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__logo">La Guinguette de la Bonde</span>
+    <nav aria-label="Liens légaux"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité &amp; cookies</a></nav>
+    <p class="demo">L’abus d’alcool est dangereux pour la santé, à consommer avec modération. Vente d’alcool interdite aux mineurs.<br>Site de démonstration — association, lieu, adresse et coordonnées fictifs. Photos libres de droits (voir CREDITS).</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

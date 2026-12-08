@@ -1,0 +1,12 @@
+{
+  "_aide": "Ardoise du midi. Le restaurateur modifie ce fichier (ou un futur mini back-office) : un bloc par jour d'ouverture. Prix en euros.",
+  "semaine": "Semaine d'exemple",
+  "formules": { "plat": 15.5, "entree_plat_ou_plat_dessert": 19.5, "complete": 23.5 },
+  "jours": {
+    "mardi":   { "entree": "Velouté de potimarron, graines torréfiées", "plat": "Merlu de la criée, beurre blanc nantais, poireaux fondants", "dessert": "Riz au lait vanille, caramel au beurre salé", "veggie": "Risotto d'épeautre aux champignons" },
+    "mercredi":{ "entree": "Poireaux vinaigrette, œuf mollet", "plat": "Joue de porc confite au cidre, purée maison", "dessert": "Tarte fine aux pommes", "veggie": "Galette de sarrasin, chèvre et noix" },
+    "jeudi":   { "entree": "Terrine de campagne, pickles d'oignon", "plat": "Filet de lieu jaune, mogettes au thym", "dessert": "Mousse au chocolat noir", "veggie": "Curry doux de légumes d'hiver" },
+    "vendredi":{ "entree": "Rillettes de sardine, pain grillé", "plat": "Moules de Bouin marinières, frites fraîches", "dessert": "Gâteau nantais", "veggie": "Gratin de crozets aux légumes" },
+    "samedi":  { "entree": "Huîtres de la baie (3 pièces)", "plat": "Canette rôtie, jus au miel, carottes du maraîcher", "dessert": "Crème brûlée à la fleur de sel", "veggie": "Tarte fine aux légumes rôtis" }
+  }
+}

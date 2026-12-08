@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La Pompe à Sons — Bières pression, cocktails et concerts à Machecoul</title>
+<meta name="description" content="La Pompe à Sons, bar à bières et cocktails à Machecoul : 8 pressions qui tournent, cocktails maison, concerts le vendredi, quiz, scène ouverte. Réservez votre table en ligne.">
+<link rel="canonical" href="https://pompeasons.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Pompe à Sons — bières, cocktails et concerts">
+<meta property="og:description" content="Pressions qui tournent, cocktails maison, concerts et soirées à thème. Réservation de table en ligne.">
+<meta property="og:image" content="img/cocktail-lumieres-1600.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16121c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('ps-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"La Pompe à Sons","description":"Bar à bières et cocktails avec concerts (entreprise fictive — site de démonstration)","telephone":"+33261911032","email":"tables@pompeasons.example","url":"https://pompeasons.example/","image":"https://pompeasons.example/img/cocktail-lumieres-1600.webp","priceRange":"€€","acceptsReservations":"True","address":{"@type":"PostalAddress","streetAddress":"14 rue de la Taillée","postalCode":"44270","addressLocality":"Machecoul-Saint-Même","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday"],"opens":"17:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"17:00","closes":"02:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"16:00","closes":"21:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top" aria-label="La Pompe à Sons, accueil"><span class="logo__mark" aria-hidden="true">PàS</span><span>La Pompe à Sons</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#agenda">Agenda</a><a href="#pompes">Pressions</a><a href="#cocktails">Cocktails</a><a href="#reserver">Réserver</a><a href="#infos">Infos</a>
+    </nav>
+    <div class="top__tools">
+      <button class="icon-btn" id="theme" type="button" aria-label="Basculer thème clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__poster">
+      <p class="hero__over">Machecoul · bières · cocktails · scène</p>
+      <h1><span>La Pompe</span> <span class="pink">à Sons</span></h1>
+      <p class="lead">Huit pressions qui tournent, des cocktails secoués à la minute et une petite scène où ça joue fort le vendredi.</p>
+      <div class="tonight" id="tonight" aria-live="polite"></div>
+      <div class="hero__cta"><a class="btn btn--pink" href="#reserver">Réserver une table</a><a class="btn btn--line" href="#agenda">Voir l’agenda</a></div>
+    </div>
+    <figure class="hero__photo">
+      <img src="img/cocktail-lumieres-1600.webp" srcset="img/cocktail-lumieres-800.webp 800w, img/cocktail-lumieres-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 45vw" alt="Cocktail rouge sur un comptoir en bois, guirlande lumineuse en arrière-plan" fetchpriority="high" width="1600" height="1067">
+      <span class="stamp" aria-hidden="true">Ouvert<br>mer → dim</span>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="agenda">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>L’agenda</h2>
+      <p>Entrée libre sauf mention, chapeau pour les artistes. <span class="tag">Programmation d’exemple · groupes fictifs</span></p>
+    </div>
+    <div class="week" aria-label="Le rythme de la semaine">
+      <div class="week__d is-off"><b>Lun · Mar</b><span>Repos</span></div>
+      <div class="week__d"><b>Mer</b><span>Quiz musical</span></div>
+      <div class="week__d"><b>Jeu</b><span>Scène ouverte</span></div>
+      <div class="week__d is-hot"><b>Ven</b><span>Concert</span></div>
+      <div class="week__d"><b>Sam</b><span>DJ ou concert</span></div>
+      <div class="week__d"><b>Dim</b><span>Jeux &amp; jam</span></div>
+    </div>
+    <div class="chips" id="evChips" role="group" aria-label="Filtrer l’agenda">
+      <button type="button" class="chip is-on" data-k="tout" aria-pressed="true">Tout</button>
+      <button type="button" class="chip" data-k="concert" aria-pressed="false">Concerts</button>
+      <button type="button" class="chip" data-k="quiz" aria-pressed="false">Quiz &amp; blind test</button>
+      <button type="button" class="chip" data-k="scene" aria-pressed="false">Scène ouverte</button>
+      <button type="button" class="chip" data-k="dj" aria-pressed="false">DJ</button>
+      <button type="button" class="chip" data-k="jeux" aria-pressed="false">Jeux &amp; jam</button>
+    </div>
+    <ol class="events" id="events"></ol>
+    <p class="more"><button type="button" class="btn btn--line" id="moreEv" hidden>Voir tout l’agenda</button></p>
+  </div>
+</section>
+
+<section class="section section--ink" id="pompes">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Sur les pompes</h2>
+      <p>Huit becs, des fûts qui changent toutes les semaines, surtout de petites brasseries de l’Ouest. Touchez une tireuse pour le détail. <span class="tag tag--dark">Carte d’exemple</span></p>
+    </div>
+    <div class="chips chips--dark" id="tapChips" role="group" aria-label="Filtrer les pressions">
+      <button type="button" class="chip is-on" data-s="tout" aria-pressed="true">Toutes</button>
+      <button type="button" class="chip" data-s="legere" aria-pressed="false">Légères</button>
+      <button type="button" class="chip" data-s="houblon" aria-pressed="false">Houblonnées</button>
+      <button type="button" class="chip" data-s="ronde" aria-pressed="false">Rondes &amp; brunes</button>
+      <button type="button" class="chip" data-s="sans" aria-pressed="false">Sans alcool</button>
+    </div>
+    <div class="taps" id="taps" role="list"></div>
+    <div class="tapcard" id="tapCard" aria-live="polite"></div>
+    <div class="finder">
+      <h3>Pas sûr·e ? Trois questions et on vous sert la bonne.</h3>
+      <form id="finder" class="finder__form">
+        <fieldset><legend>Plutôt…</legend><label><input type="radio" name="q1" value="clair" checked> Clair et rafraîchissant</label><label><input type="radio" name="q1" value="fonce"> Foncé et réconfortant</label></fieldset>
+        <fieldset><legend>L’amertume ?</legend><label><input type="radio" name="q2" value="non" checked> Pas trop</label><label><input type="radio" name="q2" value="oui"> J’adore</label></fieldset>
+        <fieldset><legend>Et l’alcool ?</legend><label><input type="radio" name="q3" value="oui" checked> Normal</label><label><input type="radio" name="q3" value="non"> Sans, merci</label></fieldset>
+        <button class="btn btn--yellow" type="submit">Trouver ma pression</button>
+      </form>
+      <p class="finder__res" id="finderRes" aria-live="polite"></p>
+    </div>
+    <p class="soon"><span class="soon__tag">Phase 2</span> Carte des fûts mise à jour en direct par l’équipe depuis le comptoir, avec alerte « nouveau fût ». Non incluse dans cette version.</p>
+  </div>
+</section>
+
+<section class="section" id="cocktails">
+  <div class="wrap split">
+    <div>
+      <div class="sec-head">
+        <h2>Les cocktails</h2>
+        <p>Sirops et infusions faits maison, fruits pressés au moment. <span class="tag">Prix d’exemple</span></p>
+      </div>
+      <label class="switch"><input type="checkbox" id="mockOnly"><span class="switch__ui" aria-hidden="true"></span>Seulement les sans alcool</label>
+      <ul class="cocktails" id="cocktailList"></ul>
+    </div>
+    <div class="stack">
+      <img src="img/cocktail-service-800.webp" alt="Barman versant un cocktail ambré sur un gros glaçon" loading="lazy" width="800" height="535">
+      <img src="img/cocktail-orange-800.webp" alt="Cocktail orangé dans un verre à pied, rondelle d’orange" loading="lazy" width="800" height="1197">
+    </div>
+  </div>
+</section>
+
+<section class="section section--pink" id="soirees">
+  <div class="wrap">
+    <h2>Les soirées à thème</h2>
+    <figure class="band"><img src="img/concert-1600.webp" srcset="img/concert-800.webp 800w, img/concert-1600.webp 1600w" sizes="(max-width: 1180px) 100vw, 1180px" alt="Public de dos devant une scène éclairée par des projecteurs, pendant un concert" loading="lazy" width="1600" height="1067"></figure>
+    <div class="themes">
+      <article class="theme"><h3>Quiz musical</h3><p>Le mercredi. Équipes de 2 à 6, intro à reconnaître, lots offerts par le bar. Inscription sur place à partir de 20 h.</p></article>
+      <article class="theme"><h3>Scène ouverte</h3><p>Le jeudi. Une guitare, un piano numérique et un micro sont sur place. Inscrivez-vous au comptoir, trois morceaux chacun.</p></article>
+      <article class="theme"><h3>Concert du vendredi</h3><p>Groupes de la région, rock, folk, chanson, funk. Entrée au chapeau, son réglé pour qu’on puisse encore se parler au fond.</p></article>
+      <article class="theme"><h3>Dimanche jeux</h3><p>Une étagère de jeux de société en libre-service, jam session acoustique le premier dimanche du mois.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reserver">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Réserver une table</h2>
+      <p>Pour un apéro à deux ou un groupe de vingt. Les soirs de concert, les tables réservées sont gardées jusqu’à 21 h.</p>
+    </div>
+    <form class="resa" id="resaForm" novalidate>
+      <div class="resa__main">
+        <div class="field"><span class="field__lbl" id="dLbl">1. Le jour</span><div class="dates" id="dates" role="radiogroup" aria-labelledby="dLbl"></div><p class="dayev" id="dayEv"></p></div>
+        <div class="row2">
+          <div class="field"><span class="field__lbl" id="hLbl">2. L’heure d’arrivée</span><div class="hours-pick" id="hourPick" role="radiogroup" aria-labelledby="hLbl"></div></div>
+          <div class="field"><span class="field__lbl" id="nLbl">3. Combien ?</span>
+            <div class="stepper" role="group" aria-labelledby="nLbl"><button type="button" id="nMinus" aria-label="Une personne de moins">−</button><output id="nOut" aria-live="polite">4</output><button type="button" id="nPlus" aria-label="Une personne de plus">+</button></div>
+            <p class="small" id="groupNote"></p>
+          </div>
+        </div>
+        <div class="field"><span class="field__lbl" id="zLbl">4. Où ?</span>
+          <div class="zones" role="radiogroup" aria-labelledby="zLbl">
+            <label class="zone"><input type="radio" name="zone" value="bar" checked><span><b>Côté bar</b><small>hautes tables, ambiance</small></span></label>
+            <label class="zone"><input type="radio" name="zone" value="scene"><span><b>Mezzanine</b><small>vue sur la scène</small></span></label>
+            <label class="zone"><input type="radio" name="zone" value="cour"><span><b>La cour</b><small>au calme, d’avril à octobre</small></span></label>
+          </div>
+        </div>
+      </div>
+      <aside class="resa__side">
+        <h3>Vos infos</h3>
+        <label class="field"><span class="field__lbl">Nom</span><input id="rName" autocomplete="name" required></label>
+        <label class="field"><span class="field__lbl">Téléphone</span><input id="rTel" type="tel" autocomplete="tel" required pattern="^(\+33|0)[1-9]([ .\-]?\d{2}){4}$" placeholder="06 12 34 56 78"></label>
+        <label class="field"><span class="field__lbl">Une précision ? (facultatif)</span><input id="rNote" placeholder="anniversaire, poussette, chien…"></label>
+        <div class="recap" id="recap"></div>
+        <button class="btn btn--pink btn--full" type="submit">Réserver</button>
+        <p class="small">Démo : aucune donnée n’est envoyée.</p>
+      </aside>
+      <div class="resa__done" id="resaDone" hidden tabindex="-1"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section section--ink" id="infos">
+  <div class="wrap infos">
+    <div>
+      <h2>Infos pratiques</h2>
+      <table class="hours" id="hours"><caption class="sr">Horaires</caption><tbody>
+        <tr data-d="1 2"><th scope="row">Lundi · mardi</th><td>Fermé</td></tr>
+        <tr data-d="3 4"><th scope="row">Mercredi · jeudi</th><td>17 h – minuit</td></tr>
+        <tr data-d="5 6"><th scope="row">Vendredi · samedi</th><td>17 h – 2 h</td></tr>
+        <tr data-d="0"><th scope="row">Dimanche</th><td>16 h – 21 h</td></tr>
+      </tbody></table>
+      <p class="small">Planches à grignoter (fromages, charcuterie, houmous maison) jusqu’à 22 h. Pas de cuisine chaude.</p>
+    </div>
+    <div class="infocard">
+      <p><strong>La Pompe à Sons</strong><br>14 rue de la Taillée<br>44270 Machecoul-Saint-Même</p>
+      <p><a class="btn btn--yellow" href="tel:+33261911032">02 61 91 10 32</a></p>
+      <p><a href="mailto:tables@pompeasons.example">tables@pompeasons.example</a></p>
+      <ul class="facts"><li>Salle de plain-pied, toilettes accessibles</li><li>Bouchons d’oreille gratuits au comptoir les soirs de concert</li><li>Retour en sécurité : éthylotests au bar, numéros de taxi affichés</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__logo">La Pompe à Sons</span>
+    <nav aria-label="Liens légaux"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité &amp; cookies</a></nav>
+    <p class="demo">L’abus d’alcool est dangereux pour la santé, à consommer avec modération. Vente d’alcool interdite aux mineurs.<br>Site de démonstration — bar, groupes, adresse et coordonnées fictifs. Photos libres de droits (voir CREDITS).</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
